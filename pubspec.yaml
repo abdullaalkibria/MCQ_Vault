@@ -1,0 +1,38 @@
+name: mcq
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  easy_sidemenu: ^0.7.1
+  provider: ^6.1.5
+  flutter_screenutil: ^5.9.3
+  path: ^1.9.1
+  path_provider: ^2.1.5
+  pdf: ^3.11.3
+  printing: ^5.14.2
+  sqflite_common_ffi: ^2.3.6
+  ffi: ^2.1.4
+  filepicker_windows: ^2.1.4
+  data_table_2: ^2.6.0
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+flutter_launcher_icons:
+  windows:
+    generate: true
+    image_path: "/assets/logo.png"
+    icon_size: 48
